@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there 👋, I'm [Your Name]  
 
-<!--
-**osafabbasi/osafabbasi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a passionate **Web Developer** with a commerce background, exploring the world of technology to build impactful solutions.  
 
-Here are some ideas to get you started:
+### 🚀 Skills
+- **Frontend:** HTML, CSS, JavaScript, React.js, Tailwind CSS  
+- **Backend:** Basics of Node.js & Express  
+- **Other Tools:** Git, GitHub, APIs  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Current Focus
+- Building responsive & scalable web applications  
+- Exploring AI integrations into web projects  
+- Enhancing problem-solving skills and project quality  
+
+### 🌟 Featured Projects
+- [Ashen Vipers FC Website](#) – A football club website with a clean UI and modern design  
+- [Your Project 2](#) – Short description here  
+
+---
+
+💬 **Let’s Connect:**  
+[LinkedIn](https://linkedin.com/in/your-link) | [Portfolio](#)
