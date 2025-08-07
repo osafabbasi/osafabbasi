@@ -1,4 +1,4 @@
-# Hi there 👋, I'm [Your Name]  
+# Hi there 👋, I'm Osaf Abbasi  
 
 I’m a passionate **Web Developer** with a commerce background, exploring the world of technology to build impactful solutions.  
 
@@ -13,10 +13,8 @@ I’m a passionate **Web Developer** with a commerce background, exploring the w
 - Enhancing problem-solving skills and project quality  
 
 ### 🌟 Featured Projects
-- [Ashen Vipers FC Website](#) – A football club website with a clean UI and modern design  
-- [Your Project 2](#) – Short description here  
-
+- [Ashen Vipers FC Website](#) – A football club website with a clean UI and modern design
 ---
 
 💬 **Let’s Connect:**  
-[LinkedIn](https://linkedin.com/in/your-link) | [Portfolio](#)
+LinkedIn : www.linkedin.com/in/osaf-abbasi-4721a3363 
